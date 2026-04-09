@@ -193,5 +193,5 @@ boton_confirmar.place(x=680, y=570)
 boton_limpiar = tk.Button(ventana, text="Limpiar pedido", font=("Arial",18), command=limpiar, bg="#F37D5F")
 boton_limpiar.place(x=680, y=630)
 
-ventana.mainloop() #mantiene la vantana abierta.
+ventana.mainloop() #mantiene la ventana abierta hasta cerrarla.
 
